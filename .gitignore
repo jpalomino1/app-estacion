@@ -1,0 +1,4 @@
+.env
+sftp-config.json
+assets/mp-mailer/credenciales.php
+config.php

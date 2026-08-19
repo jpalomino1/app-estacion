@@ -1,0 +1,147 @@
+/* RESET BÁSICO */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:radial-gradient(circle at top,#0f172a,#020617);
+    color:white;
+    padding:20px;
+}
+
+/* TÍTULO */
+h1{
+    font-size:36px;
+    font-weight:700;
+    letter-spacing:1px;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+/* MENSAJE */
+p{
+    width:min(450px,92%);
+    padding:13px 16px;
+    margin-bottom:20px;
+    border-radius:12px;
+
+    background:rgba(59,130,246,.12);
+    border:1px solid rgba(59,130,246,.3);
+    color:#bfdbfe;
+
+    text-align:center;
+    font-size:14px;
+}
+
+/* FORMULARIO */
+form{
+    width:min(450px,92%);
+    padding:35px;
+
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(16px);
+    border-radius:18px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.6);
+
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+/* LABEL */
+label{
+    color:#cbd5e1;
+    font-size:14px;
+    font-weight:500;
+}
+
+/* EMAIL */
+input[type="email"]{
+    width:100%;
+    padding:14px 15px;
+
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:11px;
+
+    color:white;
+    font-size:15px;
+    outline:none;
+
+    transition:.25s;
+}
+
+input[type="email"]:focus{
+    border-color:rgba(96,165,250,.7);
+    box-shadow:0 0 0 3px rgba(59,130,246,.12);
+}
+
+/* BOTÓN */
+button{
+    width:100%;
+    padding:14px 20px;
+
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#3b82f6,#1d4ed8);
+    color:white;
+
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:.5px;
+
+    cursor:pointer;
+
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(59,130,246,.3);
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 35px rgba(59,130,246,.45);
+}
+
+button:active{
+    transform:scale(.98);
+}
+
+/* LINKS */
+a{
+    margin-top:10px;
+    color:#93c5fd;
+    text-decoration:none;
+    font-size:14px;
+    transition:.25s;
+}
+
+a:hover{
+    color:#dbeafe;
+}
+
+/* OCULTAR LOS <br> */
+body > br{
+    display:none;
+}
+
+/* RESPONSIVE */
+@media(max-width:500px){
+
+    h1{
+        font-size:30px;
+    }
+
+    form{
+        padding:25px;
+    }
+}

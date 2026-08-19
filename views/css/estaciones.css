@@ -1,0 +1,127 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    min-height: 100vh;
+    color: white;
+}
+
+#wrapper{
+    padding: 40px 20px;
+}
+
+#list-estacion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#list-estacion-title{
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.btn-estacion{
+    width: 420px;
+    margin-bottom: 18px;
+    padding: 20px;
+    text-decoration: none;
+    color: white;
+
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 18px;
+
+    transition: .3s;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.35);
+}
+
+.btn-estacion:hover{
+    transform: translateY(-6px);
+    background: rgba(255,255,255,.15);
+    box-shadow: 0 20px 40px rgba(0,0,0,.45);
+}
+
+.estacion-apodo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.estacion-ubicacion{
+    margin-top: 8px;
+    font-size: 15px;
+    color: #bfdcff;
+}
+
+.estacion-visitas{
+    margin-top: 12px;
+    text-align: right;
+    font-size: 15px;
+    color: #60a5fa;
+    font-weight: bold;
+}
+
+.color-ubicacion{
+    color:#93c5fd;
+}
+
+.color-visitas{
+    color:#38bdf8;
+}
+
+.mp{
+    font-weight: bold;
+    color:#38bdf8;
+}
+
+.btn-estacion--inactiva{
+    opacity: .75;
+}
+
+.btn-estacion--inactiva::after{
+    content:" INACTIVA";
+    float:right;
+    background:#ef4444;
+    color:white;
+    padding:6px 12px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.status-led{
+    background-image:url(./svg/status.svg);
+    background-repeat:no-repeat;
+    background-position:right center;
+    background-size:22px;
+}
+
+.status-led::before{
+    content:"";
+}
+
+@media(max-width:500px){
+
+    .btn-estacion{
+        width:95%;
+    }
+
+    #list-estacion-title{
+        font-size:24px;
+        text-align:center;
+    }
+
+}

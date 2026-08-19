@@ -1,0 +1,145 @@
+/* RESET BÁSICO */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:radial-gradient(circle at top,#0f172a,#020617);
+    color:white;
+}
+
+/* TÍTULO */
+h1{
+    font-size:36px;
+    font-weight:700;
+    letter-spacing:1px;
+    margin-bottom:25px;
+}
+
+/* MENSAJE */
+p{
+    width:min(420px,90%);
+    padding:12px 16px;
+    margin-bottom:18px;
+    border-radius:12px;
+    background:rgba(239,68,68,.12);
+    border:1px solid rgba(239,68,68,.3);
+    color:#fecaca;
+    text-align:center;
+    font-size:14px;
+}
+
+/* FORMULARIO */
+form{
+    width:min(420px,90%);
+    padding:35px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(16px);
+    border-radius:18px;
+    box-shadow:0 20px 60px rgba(0,0,0,.6);
+}
+
+/* INPUTS */
+input[type="email"],
+input[type="password"]{
+    width:100%;
+    padding:14px 16px;
+
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:12px;
+
+    color:white;
+    font-size:15px;
+    outline:none;
+
+    transition:all .25s ease;
+}
+
+input[type="email"]::placeholder,
+input[type="password"]::placeholder{
+    color:#94a3b8;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus{
+    border-color:rgba(96,165,250,.7);
+    box-shadow:0 0 0 3px rgba(59,130,246,.12);
+}
+
+/* LINKS */
+a{
+    color:#93c5fd;
+    text-decoration:none;
+    font-size:14px;
+    transition:all .25s ease;
+}
+
+a:hover{
+    color:#dbeafe;
+}
+
+/* BOTÓN */
+input[type="submit"]{
+    width:100%;
+    padding:14px 20px;
+
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#3b82f6,#1d4ed8);
+    color:white;
+
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:.5px;
+
+    cursor:pointer;
+
+    transition:all .3s ease;
+    box-shadow:0 10px 25px rgba(59,130,246,.3);
+}
+
+input[type="submit"]:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 35px rgba(59,130,246,.45);
+}
+
+input[type="submit"]:active{
+    transform:scale(.98);
+}
+
+/* LINK DE RECUPERACIÓN */
+form a{
+    text-align:right;
+}
+
+/* LINK DE REGISTRO */
+body > a{
+    margin-top:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:500px){
+
+    h1{
+        font-size:30px;
+    }
+
+    form{
+        padding:25px;
+    }
+}
