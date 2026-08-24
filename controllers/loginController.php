@@ -4,13 +4,23 @@ require_once 'models/User.php';
 
 if(isset($_SESSION['id_usuario'])){
 
-    header("Location: ?slug=panel");
-    exit();
+    $usuario = getUserById($_SESSION['id_usuario']);
+
+    if($usuario[3] == "admin-estacion"){
+
+        header("Location: ?slug=administrator");
+        exit();
+
+    }else{
+
+        header("Location: ?slug=panel");
+        exit();
+
+    }
 
 }
 
 $msg_error = "";
-
 if(isset($_POST["btn_iniciar"])){
 
     $usuario = getUserByEmail($_POST["txt_email"]);
@@ -223,8 +233,17 @@ if(isset($_POST["btn_iniciar"])){
 
                 $_SESSION['id_usuario'] = $usuario[0];
 
-                header("Location: ?slug=panel");
-                exit();
+                if($usuario[3] == "admin-estacion"){
+
+                    header("Location: ?slug=administrator");
+                    exit();
+
+                }else{
+
+                    header("Location: ?slug=panel");
+                    exit();
+
+                }
             }else{
 
                 $ip = $_SERVER['REMOTE_ADDR'];

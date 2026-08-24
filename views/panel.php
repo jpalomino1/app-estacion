@@ -31,9 +31,13 @@
 				</div>
 			</a>
 		</template>
-		<a href="?slug=logout">Cerrar sesión</a>
-		
-	
+		</div>
+
+		<a href="?slug=logout" class="btn-cerrar-sesion">
+		    Cerrar sesión
+		</a>
+
+		</div>
 	</div>
 	<script src="views/js/estaciones.js">	
 			

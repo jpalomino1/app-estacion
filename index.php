@@ -45,7 +45,7 @@
 	 * */
 
 	if(isset($_SESSION['id_usuario'])){
-	    if($slug!="profile" && $slug!="panel" && $slug!="logout" && $slug!="blocked" && $slug!="reset"){
+	   if($slug!="profile" && $slug!="panel" && $slug!="detalle" && $slug!="logout" && $slug!="blocked" && $slug!="reset" && $slug!="administrator" && $slug!="map"){
 	        $slug="panel";
 	    }
 	}
